@@ -2,6 +2,9 @@
 Full-stack web app: upload a Korean menu photo, get a structured translation (5 languages).
 Azure Computer Vision OCR, then Azure OpenAI analysis. Portfolio repo; no license granted.
 
+Execution: CLOUD-OK
+UI checks in the cloud: headless Playwright against a dev server inside the VM, or the PR preview URL; never the owner's Chrome.
+
 ## Layout
 - `backend/app/`: FastAPI. `main.py` (app, CORS, middleware), `database.py` (SQLAlchemy/SQLite), `routers/scan.py`, `services/ocr.py`, `services/translator.py`, `models/schemas.py`.
 - `frontend/src/`: Next.js 16 + React 19 + Tailwind. `app/` pages, `components/`, `lib/api.ts` (API client).
