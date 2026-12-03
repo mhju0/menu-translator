@@ -9,7 +9,7 @@ No license is granted for use, copying, modification, or distribution of this co
 
 ## 소개
 
-사용자가 한국 식당 메뉴 사진을 촬영하여 업로드하면, Azure Computer Vision으로 텍스트를 추출하고 Azure OpenAI를 통해 각 메뉴 항목을 분석합니다. 원문, 번역명, 설명, 가격, 매운맛 정도, 알레르기 성분, 카테고리 등 구조화된 정보를 제공합니다.
+사용자가 한국 식당 메뉴 사진을 촬영하여 업로드하면, Azure Computer Vision으로 텍스트를 추출하고 Azure OpenAI를 통해 각 메뉴 항목을 분석합니다. 원문, 번역명, 설명, 가격, 매운맛 정도, 알레르기를 일으킬 수 있는 재료(메뉴 이름과 설명을 보고 AI가 추정), 카테고리 등 구조화된 정보를 제공합니다.
 
 ## 주요 기능
 
@@ -147,6 +147,3 @@ npm run dev
 - 내부 오류 메시지는 클라이언트에 노출되지 않음
 - 운영 환경에서는 `DISABLE_DOCS=1`로 Swagger 문서 비활성화 가능
 
-## 라이선스
-
-이 프로젝트는 내부 학습 및 개발 목적으로 작성되었습니다.
